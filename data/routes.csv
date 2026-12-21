@@ -1,0 +1,7 @@
+region,departure_port,arrival_port,nights,source_url
+Mediterranean,Barcelona,Piraeus,9,https://explorajourneys.com/us/en/destinations-globe/med/journeys/bcnpir-09-v1?id-journey=ep20260425bcnpir
+Mediterranean,Piraeus,Piraeus,7,https://cruisecaptain.ai/cruise/mediterranean-7night-2026-09-07-explora-journeys-849-2198065
+Caribbean,Miami,San Juan,7,https://www.taoticket.com/en_US/co/explora-journeys/na/explora-I
+Caribbean,San Juan,Miami,7,https://www.taoticket.com/en_US/co/explora-journeys/na/explora-I
+Caribbean,Miami,Miami,8,https://www.taoticket.com/en_US/co/explora-journeys/na/explora-I
+Northern Europe,Southampton,Copenhagen,8,https://www.cruisemapper.com/news/16929-explora-journeys-schedules-new-mediterranean-norwegian-fjords-itineraries

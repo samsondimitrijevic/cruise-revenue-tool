@@ -1,0 +1,9 @@
+suite_type_id,ship_id,suite_name,suites_available
+1,1,Terrace Suite,301
+2,1,Grand Terrace Suite,70
+3,1,Penthouse,67
+4,1,Residence,23
+5,2,Terrace Suite,301
+6,2,Grand Terrace Suite,70
+7,2,Penthouse,67
+8,2,Residence,23
