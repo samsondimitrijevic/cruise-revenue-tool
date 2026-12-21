@@ -1,0 +1,12 @@
+services:
+  db:
+    image: postgres:17
+    env_file:
+      - .env
+    ports:
+      - "5433:5432"
+    volumes:
+      - cruise_data:/var/lib/postgresql/data
+
+volumes:
+  cruise_data:
