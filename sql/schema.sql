@@ -50,3 +50,7 @@ CREATE TABLE IF NOT EXISTS bookings (
     CHECK (price_per_night > 0),
     CHECK (cancel_date IS NULL OR cancel_date >= booking_date)
 );
+
+
+-- Find the bookings of one voyage and suite type quickly.
+CREATE INDEX IF NOT EXISTS bookings_voyage ON bookings (voyage_id, suite_type_id);
