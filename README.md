@@ -2,6 +2,8 @@
 
 A small revenue management tool for cruises. It shows which voyages need action, suggests a price, and lets a manager decide.
 
+![The app](images/app.png)
+
 **All prices, bookings and voyage dates are synthetic.** The two ships are fictional. The suite mix and routes come from public sources, listed in `data/ships.csv` and `data/routes.csv`. This project is not connected to or endorsed by any cruise line.
 
 ## What it does
