@@ -1,0 +1,6 @@
+pandas
+numpy
+psycopg[binary]
+python-dotenv
+streamlit
+pytest
